@@ -1,0 +1,33 @@
+project:
+  type: website
+  output-dir: _site
+
+website:
+  title: "Isaac Yu"
+  description: "Personal portfolio of Isaac Yu, UCLA Statistics & Data Science and Economics student."
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - href: experience.qmd
+        text: Experience
+      - href: resume.qmd
+        text: Resume
+    right:
+      - icon: envelope
+        href: mailto:isaac.yu.04@gmail.com
+        aria-label: Email
+      - icon: linkedin
+        href: https://www.linkedin.com/in/isaactyu/
+        aria-label: LinkedIn
+      - icon: github
+        href: https://github.com/isaacyu04
+        aria-label: GitHub
+  page-footer:
+    center: "© 2026 Isaac Yu · Built with [Quarto](https://quarto.org)"
+
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    toc: false

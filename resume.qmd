@@ -1,0 +1,9 @@
+---
+title: "Resume"
+---
+
+[Download resume (PDF)](files/Isaac_Yu_Resume.pdf){.btn .btn-primary download="Isaac_Yu_Resume.pdf"}
+
+<object data="files/Isaac_Yu_Resume.pdf" type="application/pdf" class="resume-embed" aria-label="Isaac Yu resume">
+  <p>Your browser can't display the PDF here. [Open the resume](files/Isaac_Yu_Resume.pdf) instead.</p>
+</object>

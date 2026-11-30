@@ -1,0 +1,8 @@
+/* Full-height embedded resume on the Resume page. */
+.resume-embed {
+  display: block;
+  width: 100%;
+  height: 85vh;
+  margin-top: 1rem;
+  border: 1px solid #dee2e6;
+}

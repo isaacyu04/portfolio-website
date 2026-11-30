@@ -1,0 +1,39 @@
+---
+title: "Experience"
+---
+
+## Education
+
+**University of California, Los Angeles (UCLA)** · Los Angeles, CA  
+B.S. in Statistics & Data Science; B.A. in Economics · *Expected June 2027*
+
+- GPA 4.0/4.0; Dean's Honors List (2023–2025); John & John L. Wickham Scholarship
+- Selected coursework: Econometrics; Regression Analysis with R; Statistical Models & Data Mining; Computational Statistics & Optimization
+
+## Work and Research
+
+**California Independent System Operator (CAISO)** · Strategy and Risk Management Intern · *June 2026 – August 2026*  
+Structured project-impact data from 17 business architecture blueprints and used SQL to build data views for Databricks dashboards used by project managers and architects.
+
+**DataRes at UCLA** · Data Consultant · *January 2026 – June 2026*  
+Analyzed activity across 21,000+ user accounts to flag suspicious account sharing for a client, and led weekly analyst-client meetings.
+
+**UCLA Department of Economics** · Research Assistant · *January 2026 – June 2026*  
+Created labeled training data and reviewed model outputs for a research paper based on 200,000+ historical newspaper job ads.
+
+**Resolution Economics, LLC** · Research Intern · *September 2025 – December 2025*  
+Processed and validated litigation datasets in Excel and produced reports and trend analyses for senior consultants.
+
+**Vertex Inc.** · Product Marketing Analyst Intern · *June 2025 – August 2025*  
+Built a Power BI decision-support dashboard from customer interviews and case studies to inform product strategy.
+
+## Selected Projects
+
+**NBA Future Analytics Stars** · R · *December 2025*  
+Selected from 2,400+ applicants for the Tech Challenge; compared lasso and random forest models to rank 63 NBA rookies. [Code on GitHub](https://github.com/isaacyu04/nba-rookie-of-the-year-predictor)
+
+**TinyStories Transformer Language Model** · Python, PyTorch · *September 2026*  
+Built a small Transformer language model in PyTorch with BPE tokenization and validation tracking.
+
+**CrashCourse Los Angeles** · Power BI, Python · *September 2025*  
+Visualized 622,000+ Los Angeles traffic accidents in an interactive dashboard to surface geographic and time patterns.
