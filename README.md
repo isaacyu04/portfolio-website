@@ -32,8 +32,10 @@ In RStudio: open `isaac-yu-140xp.Rproj`, then click **Render** (or **Build → R
 
 ## Deploy (Netlify)
 
-1. Run `quarto render`.
-2. In Netlify, choose **Add new project → Deploy manually** and drag the `_site/` folder onto the page.
-3. Under **Project configuration → Change project name**, set a readable name.
+This repository is configured to build on Netlify from GitHub. Netlify installs the Quarto build plugin, runs `quarto render`, and publishes `_site/` after pushes to the connected branch.
 
-`_site/` is generated output and is not committed.
+1. In Netlify, choose **Add new site → Import an existing project**, authorize GitHub, and select `isaacyu04/portfolio-website`.
+2. Use the repository's `netlify.toml` settings: publish directory `_site`; the Quarto plugin performs the render. Do not set the local RStudio Quarto executable path as the Netlify build command.
+3. Deploy, then use **Site configuration → General → Change site name** to choose a readable `netlify.app` subdomain.
+
+After deployment, add the public URL to the **Live site** line above.
